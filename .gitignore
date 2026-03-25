@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Local data and generated splits
+data/raw/
+data/processed/
+data/splits/
+
+# Training artifacts
+outputs/
+*.pt
+*.pth
+*.npy
+
+# Keep only the report-ready summary tables
+report_assets/tables/*
+!report_assets/tables/final_metrics_table.csv
+!report_assets/tables/final_metrics_table.md

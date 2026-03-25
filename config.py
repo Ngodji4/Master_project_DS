@@ -1,0 +1,37 @@
+from pathlib import Path
+
+
+ROOT_DIR = Path(__file__).resolve().parent
+
+NUM_CLASSES = 5
+IMAGE_SIZE = 224
+BATCH_SIZE = 32
+NUM_WORKERS = 4
+
+NUM_EPOCHS = 20
+LEARNING_RATE = 1e-4
+WEIGHT_DECAY = 1e-4
+PATIENCE = 5
+
+CDW_ALPHA = 2.0
+CDW_MARGIN = 0.0
+QWK_EPSILON = 1e-10
+QWK_MODE = "quadratic"
+QWK_USE_LOG_LOSS = True
+
+SEED = 42
+
+BACKBONE_NAME = "resnet18"
+PRETRAINED = True
+
+TRAIN_RATIO = 0.70
+VAL_RATIO = 0.15
+TEST_RATIO = 0.15
+
+BINNING_STRATEGY = "quantile"
+MEAN_SCORE_MIN = 1.0
+MEAN_SCORE_MAX = 10.0
+
+DEVICE = "cuda_if_available"
+
+DEFAULT_FIGURE_DPI = 150
