@@ -155,8 +155,7 @@ The consolidated summary table used in the report is stored in:
 
 ## Reproducibility Notes
 
-- Raw datasets are excluded from version control.
-- Processed CSV files with machine-specific absolute paths are also excluded.
-- Model checkpoints are excluded because of size.
+- Raw datasets are excluded
+- Model checkpoints are excluded
 
 To reproduce the full pipeline, prepare the raw datasets locally, run the preprocessing commands above, then launch the desired training and evaluation scripts.
